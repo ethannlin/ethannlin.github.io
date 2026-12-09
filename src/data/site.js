@@ -59,7 +59,7 @@ export const site = {
     ],
     news: [], // empty = no news section
     experience: [
-        ["Visiting Researcher", "DOCOMO Innovations", "2026-now"],
+        ["Visiting Researcher", "DOCOMO Innovations, Inc.", "2026-now"],
         ["Research Assistant", "Santa Clara University", "2024-now"],
         ["Embedded Software Engineer Co-op", "Nokia", "2026"],
     ],
